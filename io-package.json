@@ -8,7 +8,7 @@
     },
     "desc": {
       "en": "Execute Home Assistant integrations in a dedicated runtime",
-      "de": "Home-Assistant-Integrationen in einer eigenen Runtime ausführen"
+      "de": "Home-Assistant-Integrationen in einer eigenen Runtime ausf\u00fchren"
     },
     "authors": [
       "Voodoo2man"
