@@ -1,0 +1,10 @@
+name: iobroker-ha-runtime
+services:
+  homeassistant:
+    image: ghcr.io/home-assistant/home-assistant:${HA_VERSION:?Set HA_VERSION in .env to a concrete tested release tag}
+    restart: unless-stopped
+    network_mode: host
+    volumes:
+      - ./config:/config
+    environment:
+      TZ: ${TZ:-Europe/Berlin}

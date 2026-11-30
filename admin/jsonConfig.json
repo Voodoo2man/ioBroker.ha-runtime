@@ -1,0 +1,37 @@
+{
+  "type": "panel",
+  "items": {
+    "intro": {
+      "type": "staticText",
+      "text": "Start the dedicated runtime using runtime/compose.yaml, complete Home Assistant onboarding and create a long-lived access token.",
+      "xs": 12
+    },
+    "url": {
+      "type": "text",
+      "label": "Runtime URL",
+      "xs": 12,
+      "sm": 8
+    },
+    "token": {
+      "type": "password",
+      "label": "Home Assistant access token",
+      "xs": 12,
+      "sm": 8
+    },
+    "entityFilter": {
+      "type": "text",
+      "label": "Entity domains (comma separated; empty = all)",
+      "xs": 12
+    },
+    "allowWrites": {
+      "type": "checkbox",
+      "label": "Enable device control from ioBroker",
+      "xs": 12
+    },
+    "loadCatalog": {
+      "type": "checkbox",
+      "label": "Load available integration domains (requires HA administrator)",
+      "xs": 12
+    }
+  }
+}

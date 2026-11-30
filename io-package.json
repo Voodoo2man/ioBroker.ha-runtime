@@ -1,0 +1,124 @@
+{
+  "common": {
+    "name": "ha-runtime",
+    "version": "0.0.1",
+    "titleLang": {
+      "en": "Home Assistant Runtime",
+      "de": "Home Assistant Runtime"
+    },
+    "desc": {
+      "en": "Execute Home Assistant integrations in a dedicated runtime",
+      "de": "Home-Assistant-Integrationen in einer eigenen Runtime ausführen"
+    },
+    "authors": [
+      "Voodoo2man"
+    ],
+    "licenseInformation": {
+      "type": "free",
+      "license": "MIT"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "ha-runtime.svg",
+    "enabled": false,
+    "loglevel": "info",
+    "tier": 3,
+    "mode": "daemon",
+    "type": "iot-systems",
+    "compact": false,
+    "adminUI": {
+      "config": "json"
+    },
+    "dependencies": [
+      {
+        "js-controller": ">=7.0.0"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=7.0.0"
+      }
+    ],
+    "news": {
+      "0.0.1": {
+        "en": "Experimental runtime bridge",
+        "de": "Experimentelle Runtime-Anbindung"
+      }
+    }
+  },
+  "native": {
+    "url": "http://127.0.0.1:8124",
+    "token": "",
+    "entityFilter": "",
+    "allowWrites": false,
+    "loadCatalog": false
+  },
+  "encryptedNative": [
+    "token"
+  ],
+  "protectedNative": [
+    "token"
+  ],
+  "objects": [],
+  "instanceObjects": [
+    {
+      "_id": "info",
+      "type": "channel",
+      "common": {
+        "name": "Runtime"
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.connection",
+      "type": "state",
+      "common": {
+        "name": "connection",
+        "type": "boolean",
+        "role": "indicator.connected",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.version",
+      "type": "state",
+      "common": {
+        "name": "version",
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.entityCount",
+      "type": "state",
+      "common": {
+        "name": "entityCount",
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "info.catalog",
+      "type": "state",
+      "common": {
+        "name": "catalog",
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": "[]"
+      },
+      "native": {}
+    }
+  ]
+}
